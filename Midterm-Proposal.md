@@ -1,5 +1,6 @@
 
-Phone hack I would assign the buttons different sounds to play when they are pressed, to create a variety of sound experiences. These would create a layered effect when multiple buttons are pressed. A photocell will detect when the phone is in the cradle or not. Potentially LEDs in the cradle will echo the volume of the sound in their brightness.
+Phone hack:
+I would assign the buttons different sounds to play when they are pressed, to create a variety of sound experiences. These would create a layered effect when multiple buttons are pressed. A photocell will detect when the phone is in the cradle or not. Potentially LEDs in the cradle will echo the volume of the sound in their brightness.
 
 ![sketch](http://68.media.tumblr.com/0692be8817cf8b7400f8315ea36ccc1c/tumblr_olpm0bxGst1v0kdaso1_1280.jpg)
 

@@ -2,6 +2,8 @@ Voyerisms
 
 For my project I'm going to use a collection of photos and videos that are triggered by the movements of an accelerometer enclosed in the object. I'd plan to have these snapshots projected on the wall next to the object. I liked the commentary from my last piece about the feeling of looking into someones life, and I'd like to place the audience in that position again, though with a more inclusive experience. The piece would be wireless, so one could pick up the piece without feeling restricted by wires.
 
+![sketch](https://68.media.tumblr.com/cb2d0d1f7baebce22e7e1c22394ae90e/tumblr_oo90smuqjO1w6zv6so1_1280.jpg)
+
 Materials:  
 Accelerometer, Arduino Uno (101 or RTFs), photos, processing, hinges, magnets, wood (ideally, i dunno if i want to end up using another material to cover the enclosure)  
 

@@ -4,4 +4,4 @@ In this project I repurposed a phone to be an interactive soundscape generator. 
 
 ![vid](https://68.media.tumblr.com/5548cfdbb6456eafcdad3f6fd7644884/tumblr_onj1yk4WOl1w6zv6so1_1280.jpg)
 
-[vid](https://youtu.be/nCEPyrpbWTw)
+[vid](https://youtu.be/hWO3Yyv-G6A)
